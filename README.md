@@ -46,6 +46,18 @@ This setup allows the gears to rotate together while maintaining the defined gea
 
 ---
 
+## 🧠 Skills Demonstrated
+
+- CAD Assembly
+- Mechanical Joint Constraints
+- Robot Kinematics Basics
+- Spur Gear Design
+- Gear Ratio Calculations
+- Gear Transmission Systems
+- Onshape Assembly Studio
+
+---
+
 ## 🖼 Gear System Preview
 
 <img width="509" height="475" alt="image" src="https://github.com/user-attachments/assets/d063f334-6512-446f-827b-d61efdc92e5d" />
